@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/nannies.asp",
+      "destination": "/nannies.asp.html"
+    },
+    {
+      "source": "/default.asp",
+      "destination": "/default.asp.html"
+    },
+    {
+      "source": "/resources.asp",
+      "destination": "/resources.asp.html"
+    }
+  ]
+}
